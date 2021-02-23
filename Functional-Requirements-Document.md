@@ -27,3 +27,5 @@
 | 24 | A user should be able to establish a subscription for frequently purchased items | Low | Automatically purchases items for the user again after specified interval |
 | 25 | A user should be able to view all past purchases | High | |
 | 26 | A user should be able to purchase an item again with from past purchases; bypassing cart phase | Low | |
+| 27| A user should be able to create an account| High| |
+|28| A user should be able to delete their account| High| |
